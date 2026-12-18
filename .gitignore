@@ -1,0 +1,18 @@
+# Keep research data, outputs and local SDK installations out of Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/src/
+!/src/font/
+!/src/graphics/
+!/src/storage/
+!/src/*/*.c
+!/src/*/*.h
+!/probes/
+!/probes/arm_link.c
+!/probes/fixture.s
+!/tests/
+!/tests/*.c
+!/tools/
+!/tools/check.py
