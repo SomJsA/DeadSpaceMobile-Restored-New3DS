@@ -1,6 +1,6 @@
 # Dead Space Mobile: Restored · New Nintendo 3DS
 
-[主项目 / Project hub](https://github.com/SomJsA/DeadSpaceMobile-Restored) · [开发预告 / Announcement](https://github.com/SomJsA/DeadSpaceMobile-Restored-New3DS/releases/tag/research-20261218) · [English](#english)
+[主项目 / Project hub](https://github.com/SomJsA/DeadSpaceMobile-Restored) · [English](#english)
 
 **开发中，暂时没有可玩的版本。** 我想让玩家在 New Nintendo 3DS 上从新档进入第一章，走动、转身，抵达检查点，关机后还能从那里继续。
 
