@@ -1,18 +1,39 @@
-# Keep research data, outputs and local SDK installations out of Git.
+# Explicit allowlist for the public source repository.
+# Local research, generated code, original assets, logs and SDKs are excluded.
 *
 !/.gitignore
 !/.gitattributes
 !/README.md
+
 !/src/
 !/src/font/
+!/src/font/font.c
+!/src/font/font.h
+!/src/font/font_seq.c
+!/src/font/font_seq.h
 !/src/graphics/
+!/src/graphics/gb_arm.c
+!/src/graphics/gb_arm.h
+!/src/graphics/gb_pixels.c
+!/src/graphics/gb_pixels.h
+!/src/graphics/glesbridge.c
+!/src/graphics/glesbridge.h
 !/src/storage/
-!/src/*/*.c
-!/src/*/*.h
+!/src/storage/n3ds_vfs.c
+!/src/storage/n3ds_vfs.h
+
 !/probes/
 !/probes/arm_link.c
 !/probes/fixture.s
+
 !/tests/
-!/tests/*.c
+!/tests/test_arm.c
+!/tests/test_font.c
+!/tests/test_font_seq.c
+!/tests/test_glesbridge.c
+!/tests/test_pixels.c
+!/tests/test_vfs.c
+!/tests/vfs_f1_tests.c
+
 !/tools/
 !/tools/check.py
