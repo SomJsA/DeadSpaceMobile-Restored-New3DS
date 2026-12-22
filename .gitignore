@@ -4,6 +4,8 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/screenshots/
+!/screenshots/latest-startup.png
 
 !/src/
 !/src/font/

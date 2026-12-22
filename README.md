@@ -6,7 +6,11 @@
 
 ## 进展
 
-在 Azahar 的 New 3DS 配置下，早期实验曾由游戏引擎绘制原版耳机提示，并采集到非静音音频。2026 年 12 月 21 日，较新的实验已能打开原版音频资源并继续执行启动逻辑。最新构建仍停在黑屏，未输出游戏音频。难度选择、开场运镜、第一章操作和掌机实测仍待验证。
+2026 年 12 月 22 日，Azahar 的 New 3DS 新档实跑显示了游戏引擎绘制的耳机提示，并采集到非静音游戏音频。本次运行在耳机提示期间继续加载启动资源，最终画面如下。
+
+![Azahar 模拟 New 3DS 时显示的游戏耳机提示](screenshots/latest-startup.png)
+
+难度选择、开场运镜、第一章操作和掌机实测仍待验证。
 
 这里公开的是能脱离游戏数据单独构建的模块。它们使用自制输入来检查绘图、字体和存储行为。完整游戏、原版资源、存档和转译后的游戏代码均未收录。GitHub 自动生成的源码压缩包无法在掌机上直接运行。
 
@@ -24,7 +28,7 @@
 
 **Early research. No playable build is available yet.** The first milestone is a fresh start in Chapter 1 on New Nintendo 3DS. I want to be able to move, turn, reach a checkpoint, and resume from it after a restart.
 
-An earlier Azahar test using the New 3DS configuration showed the original headphone prompt drawn by the game engine and captured non-silent game audio. As of December 21, 2026, newer tests can open the original audio resources and continue through startup. The latest build still stops on a black screen with no game audio output. Difficulty selection, the opening camera sequence, Chapter 1 controls, and behavior on physical hardware remain unverified.
+On December 22, 2026, a fresh-save run in Azahar's New 3DS configuration showed the game engine's headphone prompt and captured non-silent game audio. The run continued loading startup resources while the prompt was visible. The screenshot above is the final frame from that run. Difficulty selection, the opening camera sequence, Chapter 1 controls, and behavior on physical hardware remain unverified.
 
 This repository contains the parts you can build without game data. Synthetic tests cover a subset of GLES commands, pixel layout, font handling, and storage recovery. The game, assets, saves, and translated game code are excluded. The source archives on GitHub cannot run on a console.
 
