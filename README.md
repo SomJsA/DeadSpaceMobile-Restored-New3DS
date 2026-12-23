@@ -6,6 +6,8 @@
 
 ## 进展
 
+原 touchHLE 路线给 New 3DS 带来了额外的运行开销。这次模拟器实测拿到了 **436 秒一帧的“好成绩”**。接下来会换用开销更低的实现方案，预计开发约一个月。
+
 2026 年 12 月 22 日，Azahar 的 New 3DS 新档实跑显示了游戏引擎绘制的耳机提示，并采集到非静音游戏音频。本次运行在耳机提示期间继续加载启动资源，最终画面如下。
 
 ![Azahar 模拟 New 3DS 时显示的游戏耳机提示](screenshots/latest-startup.png)
@@ -27,6 +29,8 @@
 ## English
 
 **Early research. No playable build is available yet.** The first milestone is a fresh start in Chapter 1 on New Nintendo 3DS. I want to be able to move, turn, reach a checkpoint, and resume from it after a restart.
+
+The original touchHLE-based approach added overhead on New 3DS. Emulator testing yielded an **“impressive” 436 seconds per frame**. I’m switching to a lower-overhead approach and estimate about one month of development.
 
 On December 22, 2026, a fresh-save run in Azahar's New 3DS configuration showed the game engine's headphone prompt and captured non-silent game audio. The run continued loading startup resources while the prompt was visible. The screenshot above is the final frame from that run. Difficulty selection, the opening camera sequence, Chapter 1 controls, and behavior on physical hardware remain unverified.
 
