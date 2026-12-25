@@ -4,15 +4,21 @@
 
 **开发中，暂时没有可玩的版本。** 我想让玩家在 New Nintendo 3DS 上从新档进入第一章，走动、转身，抵达检查点，关机后还能从那里继续。
 
-## 进展
+## C99 重写进展
 
-原 touchHLE 路线给 New 3DS 带来了额外的运行开销。这次模拟器实测拿到了 **436 秒一帧的“好成绩”**。接下来会换用开销更低的实现方案，预计开发约一个月。
+受 IvaYar 的独立 3DS 移植项目启发，我正在**用 C99 从头重写引擎**。目标是让 New Nintendo 3DS 和 PS Vita 共用引擎核心，各自使用原生后端。[IvaYar 的 3DS 项目](https://github.com/IvaYar/dead-space-3ds-port)
+
+请再给我大约一个月，我会更新下一阶段进展。下图来自 New Nintendo 3DS 的早期真机测试。[r/3DSPorts 原帖](https://www.reddit.com/r/3DSPorts/comments/1ysg7ap/it_runs_on_the_3dsas_for_how_well_it_performs/)
+
+<a href="https://www.reddit.com/r/3DSPorts/comments/1ysg7ap/it_runs_on_the_3dsas_for_how_well_it_performs/"><img src="screenshots/c99-rewrite-new3ds.png" alt="C99 引擎原型在 New Nintendo 3DS 真机上运行" width="360"></a>
+
+### 早期 Azahar 验证
 
 2026 年 12 月 22 日，Azahar 的 New 3DS 新档实跑显示了游戏引擎绘制的耳机提示，并采集到非静音游戏音频。本次运行在耳机提示期间继续加载启动资源，最终画面如下。
 
 ![Azahar 模拟 New 3DS 时显示的游戏耳机提示](screenshots/latest-startup.png)
 
-难度选择、开场运镜、第一章操作和掌机实测仍待验证。
+完整的第一章游玩流程和真机性能仍在验证中。
 
 这里公开的是能脱离游戏数据单独构建的模块。它们使用自制输入来检查绘图、字体和存储行为。完整游戏、原版资源、存档和转译后的游戏代码均未收录。GitHub 自动生成的源码压缩包无法在掌机上直接运行。
 
@@ -30,9 +36,14 @@
 
 **Early research. No playable build is available yet.** The first milestone is a fresh start in Chapter 1 on New Nintendo 3DS. I want to be able to move, turn, reach a checkpoint, and resume from it after a restart.
 
-The original touchHLE-based approach added overhead on New 3DS. Emulator testing yielded an **“impressive” 436 seconds per frame**. I’m switching to a lower-overhead approach and estimate about one month of development.
+IvaYar’s independent New 3DS port inspired a ground-up **C99 engine rewrite**.
+I’m building a shared engine core for New Nintendo 3DS and PlayStation Vita,
+with a native backend for each handheld. [IvaYar’s 3DS project](https://github.com/IvaYar/dead-space-3ds-port)
 
-On December 22, 2026, a fresh-save run in Azahar's New 3DS configuration showed the game engine's headphone prompt and captured non-silent game audio. The run continued loading startup resources while the prompt was visible. The screenshot above is the final frame from that run. Difficulty selection, the opening camera sequence, Chapter 1 controls, and behavior on physical hardware remain unverified.
+Please give me about a month for the next progress update. The first screenshot
+shows an early New Nintendo 3DS hardware test. [Original r/3DSPorts post](https://www.reddit.com/r/3DSPorts/comments/1ysg7ap/it_runs_on_the_3dsas_for_how_well_it_performs/)
+
+On December 22, 2026, a fresh-save run in Azahar's New 3DS configuration showed the game engine's headphone prompt and captured non-silent game audio. The run continued loading startup resources while the prompt was visible. The earlier Azahar screenshot above shows the final frame from that run. Full Chapter 1 play and performance on hardware are still being tested.
 
 This repository contains the parts you can build without game data. Synthetic tests cover a subset of GLES commands, pixel layout, font handling, and storage recovery. The game, assets, saves, and translated game code are excluded. The source archives on GitHub cannot run on a console.
 
